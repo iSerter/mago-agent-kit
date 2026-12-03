@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mago": {
+      "type": "http",
+      "url": "https://app.usemago.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MAGO_API_TOKEN}"
+      }
+    }
+  }
+}

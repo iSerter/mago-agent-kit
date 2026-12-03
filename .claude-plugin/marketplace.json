@@ -1,0 +1,16 @@
+{
+  "name": "usemago",
+  "description": "The MAGO agent kit: marketing skills and subagents for Claude Code that write into your MAGO workspace.",
+  "owner": {
+    "name": "SAGE GRIDS LTD",
+    "url": "https://usemago.com"
+  },
+  "plugins": [
+    {
+      "name": "mago",
+      "source": "./plugin",
+      "description": "Marketing skills and subagents that record your agent's research, positioning, content plans and reviews in MAGO.",
+      "category": "marketing"
+    }
+  ]
+}

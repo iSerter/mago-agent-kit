@@ -1,0 +1,14 @@
+{
+  "name": "mago",
+  "displayName": "MAGO",
+  "version": "0.1.0",
+  "description": "Marketing skills and subagents that record your agent's research, positioning, content plans and reviews in your MAGO workspace over MCP.",
+  "author": {
+    "name": "SAGE GRIDS LTD",
+    "url": "https://usemago.com"
+  },
+  "homepage": "https://usemago.com",
+  "repository": "https://github.com/iSerter/mago-agent-kit",
+  "license": "MIT",
+  "keywords": ["marketing", "mcp", "positioning", "content-planning", "research", "launch"]
+}
